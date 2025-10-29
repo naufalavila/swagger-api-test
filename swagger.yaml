@@ -133,7 +133,7 @@ components:
 
     SiswaInput:
       type: object
-      required: [nama, jurusan, kelas]
+      required: [nama, jurusan, absen, kelas, alamat, telpon, email, tanggal_lahir, jenis_kelamin]
       properties:
         nama: 
           type: string
